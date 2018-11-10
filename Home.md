@@ -8,3 +8,9 @@
 * simple reporters notification publishing interface
 * host text/html
 * extensible resolver from generic abstraction
+
+### iterative dev plan
+* mvp 1: reporter service, signal file sans UI abstraction, email interface, existing inbound gateway
+* mmp 1: reporter service, signal file with UI abstraction, email interface, API Gateway, fixed resolvers
+* mvp 2: resolver abstraction, supporting signal config
+* mmp 2: UI subscriber implementation, subscriber infra
