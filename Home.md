@@ -23,7 +23,7 @@
 * Broker: examines config for redirect to proper Resolver
 * Resolver: Automation provider, could be “anything, anywhere”
 
-
+![Components](https://github.com/SynapseProject/Syntinel.Design/raw/master/diagrams/components.png)
 
 ## Signal and Cues
 * JSON message that contains
