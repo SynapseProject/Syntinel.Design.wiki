@@ -10,16 +10,17 @@
 * extensible resolver from generic abstraction
 
 ## Components
-### Recon: Scripts, agents, or services that discover actionable data
-* Synapse Plans
-* as simple as bash/curl on cron or powershell on task scheduler
-* SaaS, such as EC2 resize info
-### Reporter: Service interface for publishing data
-* Recon --> Reporter
-* Anything --> Reporter
-### Relay: Asynchronous push-notification request/response for client interaction
-* Mobile-first: Slack, Teams, Email, native-mobile
-### Resolver: Receives client response and passes to automation provider
+### Reporter
+Scripts, Services, or Agents that discover and forward actionable data to the Relay tier.
+### Recon
+A Syntinel-provided Reporter.
+### Relay Tier
+* Formats Reporter data to "Signal"
+* Sends Signal message to Subscribers (push notification)
+* Record Signal message in Store
+* Includes Gateway for Signal Cue Response
+### Resolver
+Receives client response and passes to automation provider.
 * Broker: examines config for redirect to proper Resolver
 * Resolver: Automation provider, could be “anything, anywhere”
 
