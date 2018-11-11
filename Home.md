@@ -10,10 +10,10 @@
 * extensible resolver from generic abstraction
 
 ## Components
-### Recon: Scripts or Services that discover actionable data
+### Recon: Scripts, agents, or services that discover actionable data
 * Synapse Plans
-* bash/curl on cron, powershell on scheduler
-* SaaS, such as Cloudablility resize info
+* as simple as bash/curl on cron or powershell on task scheduler
+* SaaS, such as EC2 resize info
 ### Reporter: Service interface for publishing data
 * Recon --> Reporter
 * Anything --> Reporter
